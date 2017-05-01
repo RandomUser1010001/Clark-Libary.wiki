@@ -2,7 +2,7 @@ Welcome to the official Clark-Library info page.
 
 Clark Library is a free file that you can use any way you like.
 
-Please, feel free to download this file and enjoy it.
+Please, feel free to download this file and use it to its full extent.
 
 If you want to become a Dev or a Beta, please create a pull request and add an HTML file. On the file, you should write your Github username, your real name, and a sentence or two on why we should add you to our team.
 
